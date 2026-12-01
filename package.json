@@ -25,6 +25,7 @@
     "@loglayer/transport-simple-pretty-terminal": "^3.2.0",
     "@ng-icons/core": "^32.2.0",
     "@ng-icons/lucide": "^32.2.0",
+    "@ngrx/signals": "22.0.1",
     "@scalar/hono-api-reference": "^0.10.16",
     "@spartan-ng/brain": "^1.0.2",
     "bcrypt": "^6.0.0",

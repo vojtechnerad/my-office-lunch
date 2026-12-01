@@ -1,6 +1,7 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { RouterModule } from '@angular/router';
 import { NxWelcome } from './nx-welcome';
+import { AppStore } from './state/app.store';
 
 @Component({
   imports: [NxWelcome, RouterModule],
@@ -9,5 +10,5 @@ import { NxWelcome } from './nx-welcome';
   styleUrl: './app.scss',
 })
 export class App {
-  protected title = 'web';
+  protected readonly title = inject(AppStore).title;
 }
